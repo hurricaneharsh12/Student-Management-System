@@ -49,7 +49,7 @@ to your actual MySQL root password.
 ### Step 5 — Run the project
 Run `Main.java` — you'll see a menu in the console to Add/View/Update/Delete students.
 
-## What This Project Demonstrates (for your resume/interview)
+## What This Project Demonstrates
 - JDBC — Connection, PreparedStatement, Statement, ResultSet
 - CRUD operations — Create, Read, Update, Delete
 - PreparedStatement usage to prevent SQL Injection
@@ -58,8 +58,3 @@ Run `Main.java` — you'll see a menu in the console to Add/View/Update/Delete s
 - try-with-resources — proper resource management
 - Exception handling — SQLException handling
 
-## How to talk about this in an interview
-"I built a Student Management System using core Java and JDBC to understand
-how Java applications interact with relational databases. I implemented the DAO
-pattern to separate database logic, used PreparedStatement to prevent SQL
-injection, and handled all CRUD operations with proper exception handling."
